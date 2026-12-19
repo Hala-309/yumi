@@ -1,0 +1,8 @@
+{
+  "name": "yawmi-ala-alsalah",
+  "productName": "Yawmi",
+  "version": "1.0.0",
+  "description": "يومي على الصلاة",
+  "main": "main.js",
+  "private": true
+}
